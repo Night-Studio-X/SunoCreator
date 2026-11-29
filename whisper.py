@@ -2,23 +2,28 @@ from faster_whisper import WhisperModel
 import json
 from pathlib import Path
 
-try:
-    model = WhisperModel(
-        "base",
-       device="cuda",
-        compute_type="float16",
-    )
-    print("Model loaded in cuda")
+# try:
+#     model = WhisperModel(
+#         "tiny",
+#        device="cuda",
+#         compute_type="float16",
+#     )
+#     print("Model loaded in cuda")
 
-except Exception:
-    model = WhisperModel(
-         "base",
+# except Exception:
+#     model = WhisperModel(
+#          "base",
+#         device="cpu",
+#          compute_type="int8",
+#     )
+#     print("Model loaded in cpu")
+
+model = WhisperModel(
+         "tiny",
         device="cpu",
          compute_type="int8",
     )
-    print("Model loaded in cpu")
-
-
+print("Model loaded in cpu")
 
 def get_full_transcript():
 

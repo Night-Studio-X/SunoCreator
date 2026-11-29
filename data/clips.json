@@ -1,0 +1,93 @@
+{
+  "id": 1,
+  "clips": [
+    {
+      "id": 0,
+      "segment_ids": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "hook": "Struggling to fall back asleep? This weird eye movement trick disrupts proprioception and helps your brain forget your body position.",
+      "recommended_title": "The Secret Eye Movement Trick to Fall Asleep Fast"
+    },
+    {
+      "id": 1,
+      "segment_ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "hook": "The secret to long-term resilience and becoming 'mentally dangerous' starts with mastering your morning cortisol.",
+      "recommended_title": "How to Build an Unbreakable Mindset Through Cortisol"
+    },
+    {
+      "id": 2,
+      "segment_ids": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "hook": "Why do we freeze under pressure? Neuroscientist Andrew Huberman reveals what actually happens in the brain when high stakes make us choke.",
+      "recommended_title": "Why High Stakes Make Us Choke Under Pressure"
+    },
+    {
+      "id": 3,
+      "segment_ids": [
+        418,
+        419,
+        420,
+        421,
+        422
+      ],
+      "hook": "The secret weapon of top performers isn't just grinding—it's mastering the 'off' switch.",
+      "recommended_title": "The Art of the Off Switch for Elite Performers"
+    },
+    {
+      "id": 4,
+      "segment_ids": [
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523
+      ],
+      "hook": "Stop letting anxiety control you. Use this simple two-column exercise to separate what you can and cannot control.",
+      "recommended_title": "The Two-Column Exercise to Eliminate Anxiety"
+    }
+  ]
+}

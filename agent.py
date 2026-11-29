@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import time
 from pydantic_ai.exceptions import ModelUnavailableError
+from clip_info import get_clips_info
 
 
 load_dotenv()
@@ -138,6 +139,9 @@ def generate_content_from_transcript():
                 clips_data.model_dump_json(indent=2) + "\n",
                 encoding="utf-8",
             )
+
+            get_clips_info() #parses every clip info from clips.json
+
             return clips_data
         except ModelUnavailableError:
             if attempt == 2:
